@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: c4ca0e4b18cbf1948bd3186a81b89d50
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - onDamageMaterial: {fileID: 2100000, guid: 0be5974dbfae0504793fab105432942a, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
